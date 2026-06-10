@@ -1,0 +1,36 @@
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+padding:40px;
+}
+.container{
+background:white;
+padding:20px;
+border-radius:10px;
+width:400px;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+.search-box{
+display:flex;
+gap:10px;
+}
+input{
+flex:1;
+padding:10px;
+}
+button{
+padding:10px 15px;
+cursor:pointer;
+}
+.weather-card{
+margin-top:20px;
+}
+.hidden{
+display:none;
+}
+.error{
+color:red;
+margin-top:10px;
+}
